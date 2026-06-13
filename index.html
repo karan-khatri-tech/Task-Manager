@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>TASK MANAGER</title>
+</head>
+<body>
+    <header>
+        <h1 class="heading">TASK MANAGER</h1>
+    </header>
+
+    <main>
+        <div class="main-container box">
+            <div class="grid grid-three--cols">
+            <div class="common-box TODO">
+                <h2 class="subheading to-do">To-Do</h2>
+                <div class="container-list todo-list">
+                    <textarea type="text" class="input-task todo-input" draggable="true"></textarea>
+                </div>
+                <button class="add-task TODO">+ ADD Task</button>
+                <div class="line"></div>
+            </div>
+            
+
+            <div class="common-box Process">
+                <h2 class="subheading process">In Process</h2> 
+                <div class="container-list process-list">
+                    <textarea type="text" class="input-task process-input" draggable="true"></textarea>
+                </div>   
+                <button class="add-task process">+ ADD Task</button>
+                <div class="line"></div>
+            </div>
+
+            <div class="common-box Completed">
+                <h2 class="subheading completed">Completed</h2>
+                <div class="container-list completed-list">
+                    <textarea type="text" class="input-task completed-input" draggable="true"></textarea>
+                </div>
+                <button class="add-task completed">+ ADD Task</button>
+                <div class="line"></div>
+            </div>
+        </div>
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

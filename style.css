@@ -1,0 +1,192 @@
+/* Universal marker */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* To convert from px to rem */
+html{
+    font-size: 62.5%;
+}
+
+/* COLOUR SECTION */
+:root{
+    --bg-color: #F5F7FB;
+    --box-color: #FFFFFF;
+    --heading-color: #2C3E50;
+    --TODO-color: #FFE5E5;
+    --Process-color: #FFF4CC;
+    --Completed-color: #E6F4EA;
+    --subheading-color: #212121;
+    --text-color: #212121;
+    --TODO-card-color: #FF6B6B;
+    --Process-card-color: #FFD93D;  
+    --Completed-card-color: #6BCB77;
+}
+
+/* Grid SECTION*/
+
+.grid{
+    display: grid;
+}
+
+.grid-three--cols{
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    gap: 3.5rem;
+    
+}
+
+/* BODY SECTION */
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    min-height: 100vh;
+}
+
+/* HEADER SECTION */
+.heading{
+    text-align: center;
+    font-size: 5rem;
+    letter-spacing: 1.3rem;
+    font-weight:700;
+    color: var(--heading-color);    
+}
+
+/* MAIN CONTAINER */
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;   
+    min-height: auto;
+    padding-top: 2rem;
+}
+
+.main-container{
+    width:90rem;
+    height:auto;
+    min-height: 50rem;
+    background-color: var(--box-color);
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    border-radius: 1.4rem;
+    display: grid;
+    place-items: center;
+    padding: 2rem 0;
+}
+
+.common-box{
+    width:26rem;
+    height: auto;
+    min-height:48rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 8rem;
+    position: relative;
+    color: var(--subheading-color);
+    font-weight: 600;
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+
+    &.drag-over {
+  border: 2px dashed #facc15;
+}
+}
+
+.line{
+    position: absolute;
+    width: 26rem;
+    height:0rem;
+    border: 0.1rem solid #00000012;
+    top: 6rem;
+}
+
+.subheading{
+    position: absolute;
+    top:1.5rem;
+    left:8rem;
+}
+.TODO{
+    background-color: var(--TODO-color);
+}
+.Process{
+    background-color: var(--Process-color);
+}
+.Completed{
+    background-color: var(--Completed-color);
+}
+
+.add-task{
+   width: 15rem;
+   height: 3rem;
+   border: dashed #BDBDBD;
+   font-size: 2rem;
+   font-weight: 500;
+   font-style: italic;
+   color: #9E9E9E;
+   cursor: pointer; 
+   margin: 2rem 0rem 2rem 0rem;
+}
+
+.add-task:hover{
+    transition: all 0.1s ease-in-out;
+    scale: 1.1;
+}
+
+.input-task{
+    position: relative;
+    width: 100%;
+    min-height: 4rem;
+    height:auto;
+    display: block;
+    resize: none;
+    overflow-y: hidden;
+    border-radius: 1rem;
+    padding: .5rem;
+    color: var(--text-color);
+    border: 0.4rem solid transparent;
+    font: inherit;
+    outline: none;
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+
+    &:hover{
+        transition: all 0.1s ease-out;
+        scale: 1.01;
+    }
+
+    &.dragging{
+     opacity:0.6;
+    }
+
+}
+
+ .todo-input{
+    background-color: var(--TODO-card-color);
+
+    &:focus{
+        border-color: #E25555;
+    }
+}
+.process-input{
+    background-color: var(--Process-card-color);
+
+     &:focus{
+        border-color: #E6C200;
+    }
+}
+.completed-input{
+    background-color: var(--Completed-card-color);
+
+     &:focus{
+        border-color: #4CAF50;
+    }
+}
+
+
+
+
+
