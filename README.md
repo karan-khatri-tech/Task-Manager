@@ -73,7 +73,7 @@ task-manager/
 
 ## 🔗 Live Demo
 
-(Add your Vercel link here after deployment)
+(https://task-manager-seven-omega-41.vercel.app/)
 
 ---
 
